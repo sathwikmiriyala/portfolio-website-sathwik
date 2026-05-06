@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sathwik | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Sathwik's Portfolio</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="card fade-in">
+      <h2>About Me</h2>
+      <p>Hello! I'm Sathwik, a web developer passionate about building clean and functional websites. I enjoy working with HTML, CSS, JavaScript, and exploring backend technologies like Python for automation and security.</p>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project fade-in">
+        <h3>Portfolio Website</h3>
+        <p>A responsive personal portfolio showcasing my skills and projects.</p>
+      </div>
+      <div class="project fade-in">
+        <h3>To-Do App</h3>
+        <p>A simple app to add and manage tasks using JavaScript DOM manipulation.</p>
+      </div>
+      <div class="project fade-in">
+        <h3>Intelligent SOC Automation</h3>
+        <p>Python-based automation for threat detection in Security Operations Centers (SOC). Uses log parsing and anomaly detection to identify suspicious activity.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="card fade-in">
+      <h2>Contact Me</h2>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" rows="4" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+      <p id="formStatus"></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Sathwik | Built with ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
